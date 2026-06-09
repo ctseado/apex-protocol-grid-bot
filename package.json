@@ -1,0 +1,15 @@
+{
+  "name": "apexprotocol",
+  "version": "1.0.0",
+  "description": "Apex Protocol Grid Bot CLI for deterministic grid planning and offline execution",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": {
+    "apex-protocol-grid": "src/cli/main.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli/main.ts",
+    "test": "node --experimental-strip-types --test"
+  }
+}
