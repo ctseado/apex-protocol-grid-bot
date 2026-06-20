@@ -4,3 +4,9 @@ import type { GridConfig, GridLevel, GridPlan } from "./validator.ts";
 const round = (value: number, digits: number): number => {
   const factor = 10 ** digits;
   return Math.round(value * factor) / factor;
+};
+
+export const buildGridPlan = (config: GridConfig): GridPlan => {
+  const validation = validateGridConfig(config);
+  if (!validation.ok) {
+    throw new Error(`invalid grid config: ${validation.errors.join("; ")}`);
