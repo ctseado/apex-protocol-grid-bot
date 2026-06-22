@@ -1,0 +1,6 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { buildGridPlan, planFitsCapital, summarizePlan } from "../src/core/processor.ts";
+import type { GridConfig } from "../src/core/validator.ts";
+
+const baseConfig: GridConfig = {
