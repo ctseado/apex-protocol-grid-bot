@@ -4,3 +4,9 @@ import { buildGridPlan, planFitsCapital, summarizePlan } from "../src/core/proce
 import type { GridConfig } from "../src/core/validator.ts";
 
 const baseConfig: GridConfig = {
+  symbol: "btcusdt",
+  lowerPrice: 100,
+  upperPrice: 200,
+  levels: 5,
+  orderSize: 1,
+  capital: 1000,
