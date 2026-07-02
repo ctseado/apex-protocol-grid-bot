@@ -10,3 +10,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
   const validation = validateGridConfig(config);
   if (!validation.ok) {
     throw new Error(`invalid grid config: ${validation.errors.join("; ")}`);
+  }
+
+  const step = (config.upperPrice - config.lowerPrice) / (config.levels - 1);
+  const levels: GridLevel[] = [];
+
+  for (let index = 0; index < config.levels; index += 1) {
