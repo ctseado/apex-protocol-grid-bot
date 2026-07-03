@@ -10,3 +10,10 @@ const baseConfig: GridConfig = {
   levels: 5,
   orderSize: 1,
   capital: 1000,
+  feeRate: 0.01,
+};
+
+test("buildGridPlan produces evenly spaced buy and sell levels", () => {
+  const plan = buildGridPlan(baseConfig);
+
+  assert.equal(plan.symbol, "BTCUSDT");
