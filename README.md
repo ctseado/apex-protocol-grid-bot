@@ -1,0 +1,6 @@
+# Apex Protocol Grid Bot
+
+Apex Protocol Grid Bot is a deterministic, offline-safe grid strategy planner for exchange-style trading symbols. It builds arithmetic and geometric grid ladders from a price range, validates every parameter before execution, and reports projected fills, exposure, and fee-adjusted outcomes without contacting any external service.
+
+The tool is written in TypeScript and runs on a plain Node.js runtime, so a single checkout is enough to plan, simulate, and review grid configurations on any desktop operating system. All state is kept in local files, which makes runs reproducible and easy to audit.
+
