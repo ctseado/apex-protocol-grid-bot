@@ -16,3 +16,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
   const levels: GridLevel[] = [];
 
   for (let index = 0; index < config.levels; index += 1) {
+    const price = round(config.lowerPrice + step * index, 8);
+    const side = index < config.levels / 2 ? "buy" : "sell";
+    const notional = round(price * config.orderSize, 8);
+    levels.push({
+      index,
+      price,
