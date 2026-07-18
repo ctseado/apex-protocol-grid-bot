@@ -17,3 +17,9 @@ test("buildGridPlan produces evenly spaced buy and sell levels", () => {
   const plan = buildGridPlan(baseConfig);
 
   assert.equal(plan.symbol, "BTCUSDT");
+  assert.equal(plan.levels.length, 5);
+  assert.deepEqual(
+    plan.levels.map((level) => level.price),
+    [100, 125, 150, 175, 200],
+  );
+  assert.deepEqual(
