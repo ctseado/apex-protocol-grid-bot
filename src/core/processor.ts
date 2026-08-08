@@ -22,3 +22,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
     levels.push({
       index,
       price,
+      side,
+      quantity: config.orderSize,
+      notional,
+    });
+  }
+
