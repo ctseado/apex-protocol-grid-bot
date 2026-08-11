@@ -4,3 +4,9 @@ export type GridConfig = {
   upperPrice: number;
   levels: number;
   orderSize: number;
+  capital: number;
+  feeRate: number;
+};
+
+export type GridLevel = {
+  index: number;
