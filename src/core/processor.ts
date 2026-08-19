@@ -34,3 +34,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
   );
   const estimatedFees = round(totalNotional * config.feeRate, 8);
   const spacingPercent = round((step / config.lowerPrice) * 100, 6);
+
+  return {
+    symbol: config.symbol.trim().toUpperCase(),
+    levels,
+    totalNotional,
+    estimatedFees,
