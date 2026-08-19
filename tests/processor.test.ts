@@ -23,3 +23,9 @@ test("buildGridPlan produces evenly spaced buy and sell levels", () => {
     [100, 125, 150, 175, 200],
   );
   assert.deepEqual(
+    plan.levels.map((level) => level.side),
+    ["buy", "buy", "buy", "sell", "sell"],
+  );
+  assert.equal(plan.totalNotional, 750);
+  assert.equal(plan.estimatedFees, 7.5);
+  assert.equal(plan.spacingPercent, 25);
