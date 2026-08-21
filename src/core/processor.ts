@@ -40,3 +40,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
     levels,
     totalNotional,
     estimatedFees,
+    spacingPercent,
+  };
+};
+
+export const summarizePlan = (plan: GridPlan): string => {
+  const buyCount = plan.levels.filter((level) => level.side === "buy").length;
