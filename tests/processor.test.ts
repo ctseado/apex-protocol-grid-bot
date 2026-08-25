@@ -29,3 +29,10 @@ test("buildGridPlan produces evenly spaced buy and sell levels", () => {
   assert.equal(plan.totalNotional, 750);
   assert.equal(plan.estimatedFees, 7.5);
   assert.equal(plan.spacingPercent, 25);
+  assert.equal(
+    summarizePlan(plan),
+    "symbol=BTCUSDT levels=5 buy=3 sell=2 spacing=25% notional=750 fees=7.5",
+  );
+});
+
+test("planFitsCapital accounts for buy notional and fees", () => {
