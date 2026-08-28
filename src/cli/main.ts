@@ -10,3 +10,8 @@ const parseFlags = (argv: string[]): ParsedFlags => {
     if (!arg.startsWith("--")) {
       continue;
     }
+    const key = arg.slice(2);
+    const next = argv[index + 1];
+    if (next !== undefined && !next.startsWith("--")) {
+      flags[key] = next;
+      index += 1;
