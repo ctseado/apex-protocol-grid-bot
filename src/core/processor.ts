@@ -46,3 +46,9 @@ export const buildGridPlan = (config: GridConfig): GridPlan => {
 
 export const summarizePlan = (plan: GridPlan): string => {
   const buyCount = plan.levels.filter((level) => level.side === "buy").length;
+  const sellCount = plan.levels.length - buyCount;
+  return [
+    `symbol=${plan.symbol}`,
+    `levels=${plan.levels.length}`,
+    `buy=${buyCount}`,
+    `sell=${sellCount}`,
