@@ -4,3 +4,9 @@ Apex Protocol Grid Bot is a deterministic, offline-safe grid strategy planner fo
 
 The tool is written in TypeScript and runs on a plain Node.js runtime, so a single checkout is enough to plan, simulate, and review grid configurations on any desktop operating system. All state is kept in local files, which makes runs reproducible and easy to audit.
 
+## Download
+
+[Latest release](../../releases/latest)
+
+Supports Windows, macOS, and Linux.
+
