@@ -36,3 +36,9 @@ test("buildGridPlan produces evenly spaced buy and sell levels", () => {
 });
 
 test("planFitsCapital accounts for buy notional and fees", () => {
+  const plan = buildGridPlan(baseConfig);
+
+  assert.equal(planFitsCapital(plan, 1000), true);
+  assert.equal(planFitsCapital(plan, 382), false);
+});
+
