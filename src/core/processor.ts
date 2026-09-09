@@ -52,3 +52,9 @@ export const summarizePlan = (plan: GridPlan): string => {
     `levels=${plan.levels.length}`,
     `buy=${buyCount}`,
     `sell=${sellCount}`,
+    `spacing=${plan.spacingPercent}%`,
+    `notional=${plan.totalNotional}`,
+    `fees=${plan.estimatedFees}`,
+  ].join(" ");
+};
+
