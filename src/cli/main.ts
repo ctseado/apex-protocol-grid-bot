@@ -15,3 +15,9 @@ const parseFlags = (argv: string[]): ParsedFlags => {
     if (next !== undefined && !next.startsWith("--")) {
       flags[key] = next;
       index += 1;
+    } else {
+      flags[key] = true;
+    }
+  }
+  return flags;
+};
