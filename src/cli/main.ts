@@ -21,3 +21,9 @@ const parseFlags = (argv: string[]): ParsedFlags => {
   }
   return flags;
 };
+
+const readNumber = (flags: ParsedFlags, key: string, fallback: number): number => {
+  const raw = flags[key];
+  if (typeof raw !== "string") {
+    return fallback;
+  }
