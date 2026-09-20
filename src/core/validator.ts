@@ -10,3 +10,9 @@ export type GridConfig = {
 
 export type GridLevel = {
   index: number;
+  price: number;
+  side: "buy" | "sell";
+  quantity: number;
+  notional: number;
+};
+
