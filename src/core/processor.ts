@@ -58,3 +58,9 @@ export const summarizePlan = (plan: GridPlan): string => {
   ].join(" ");
 };
 
+export const planFitsCapital = (plan: GridPlan, capital: number): boolean => {
+  const buyNotional = plan.levels
+    .filter((level) => level.side === "buy")
+    .reduce((sum, level) => sum + level.notional, 0);
+  return buyNotional + plan.estimatedFees <= capital;
+};
