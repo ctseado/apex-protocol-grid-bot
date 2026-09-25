@@ -10,3 +10,9 @@ The tool is written in TypeScript and runs on a plain Node.js runtime, so a sing
 
 Supports Windows, macOS, and Linux.
 
+<img src="assets/apex-protocol-windows-44a1dc.png" width="600" alt="Apex Protocol Grid Bot Windows">
+
+<img src="assets/apex-protocol-linux-75e7ac.png" width="670" alt="Apex Protocol Grid Bot Linux">
+
+<img src="assets/apex-protocol-macos-6646b2.webp" width="600" alt="Apex Protocol Grid Bot macOS">
+
