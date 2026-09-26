@@ -16,3 +16,9 @@ export type GridLevel = {
   notional: number;
 };
 
+export type GridPlan = {
+  symbol: string;
+  levels: GridLevel[];
+  totalNotional: number;
+  estimatedFees: number;
+  spacingPercent: number;
