@@ -22,3 +22,9 @@ export type GridPlan = {
   totalNotional: number;
   estimatedFees: number;
   spacingPercent: number;
+};
+
+export type ValidationResult = {
+  ok: boolean;
+  errors: string[];
+};
