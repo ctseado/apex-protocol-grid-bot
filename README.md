@@ -16,3 +16,9 @@ Supports Windows, macOS, and Linux.
 
 <img src="assets/apex-protocol-macos-6646b2.webp" width="600" alt="Apex Protocol Grid Bot macOS">
 
+## Result
+
+![Apex Protocol Grid Bot result view](assets/apex-protocol-view1-aebf40.webp)
+
+The result view summarizes the generated ladder: grid count, step size, capital allocation per level, projected round-trip profit, and the worst-case exposure at the lower bound. Validation warnings are printed alongside the summary so a misconfigured range is caught before any simulation runs.
+
