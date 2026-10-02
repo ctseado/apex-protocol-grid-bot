@@ -22,3 +22,9 @@ Supports Windows, macOS, and Linux.
 
 The result view summarizes the generated ladder: grid count, step size, capital allocation per level, projected round-trip profit, and the worst-case exposure at the lower bound. Validation warnings are printed alongside the summary so a misconfigured range is caught before any simulation runs.
 
+## Source Layout
+
+```text
+package.json
+src/cli/main.ts
+src/core/processor.ts
