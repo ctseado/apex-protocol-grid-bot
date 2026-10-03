@@ -34,3 +34,9 @@ const isFinitePositive = (value: number): boolean =>
 
 export const validateGridConfig = (config: GridConfig): ValidationResult => {
   const errors: string[] = [];
+
+  if (config.symbol.trim().length === 0) {
+    errors.push("symbol must not be empty");
+  }
+  if (!isFinitePositive(config.lowerPrice)) {
+    errors.push("lowerPrice must be a positive finite number");
