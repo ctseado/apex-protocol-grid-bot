@@ -28,3 +28,9 @@ The result view summarizes the generated ladder: grid count, step size, capital 
 package.json
 src/cli/main.ts
 src/core/processor.ts
+src/core/validator.ts
+tests/processor.test.ts
+```
+
+- `src/cli/main.ts` parses command-line options and prints the planning report.
+- `src/core/processor.ts` builds the grid ladder and computes projected outcomes.
