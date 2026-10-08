@@ -42,3 +42,9 @@ test("planFitsCapital accounts for buy notional and fees", () => {
   assert.equal(planFitsCapital(plan, 382), false);
 });
 
+test("buildGridPlan rejects invalid bounds", () => {
+  assert.throws(
+    () => buildGridPlan({ ...baseConfig, upperPrice: 50 }),
+    /upperPrice must be greater than lowerPrice/,
+  );
+});
