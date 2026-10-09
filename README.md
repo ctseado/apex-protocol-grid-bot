@@ -34,3 +34,9 @@ tests/processor.test.ts
 
 - `src/cli/main.ts` parses command-line options and prints the planning report.
 - `src/core/processor.ts` builds the grid ladder and computes projected outcomes.
+- `src/core/validator.ts` rejects invalid ranges, step sizes, and allocation values.
+- `tests/processor.test.ts` covers ladder generation and boundary validation.
+
+Run the local checks with `node --experimental-strip-types --check src/cli/main.ts` and `node --experimental-strip-types --test`.
+
+Licensed under the MIT License.
