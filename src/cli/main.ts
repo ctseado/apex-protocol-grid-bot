@@ -27,3 +27,9 @@ const readNumber = (flags: ParsedFlags, key: string, fallback: number): number =
   if (typeof raw !== "string") {
     return fallback;
   }
+  const parsed = Number(raw);
+  return Number.isFinite(parsed) ? parsed : Number.NaN;
+};
+
+const readString = (flags: ParsedFlags, key: string, fallback: string): string => {
+  const raw = flags[key];
