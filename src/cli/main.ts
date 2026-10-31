@@ -33,3 +33,9 @@ const readNumber = (flags: ParsedFlags, key: string, fallback: number): number =
 
 const readString = (flags: ParsedFlags, key: string, fallback: string): string => {
   const raw = flags[key];
+  return typeof raw === "string" ? raw : fallback;
+};
+
+const usage = (): string =>
+  [
+    "apex-protocol-grid [options]",
