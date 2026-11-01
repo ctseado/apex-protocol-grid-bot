@@ -40,3 +40,9 @@ export const validateGridConfig = (config: GridConfig): ValidationResult => {
   }
   if (!isFinitePositive(config.lowerPrice)) {
     errors.push("lowerPrice must be a positive finite number");
+  }
+  if (!isFinitePositive(config.upperPrice)) {
+    errors.push("upperPrice must be a positive finite number");
+  }
+  if (
+    isFinitePositive(config.lowerPrice) &&
