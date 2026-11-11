@@ -52,3 +52,9 @@ export const validateGridConfig = (config: GridConfig): ValidationResult => {
     errors.push("upperPrice must be greater than lowerPrice");
   }
   if (!Number.isInteger(config.levels) || config.levels < 2) {
+    errors.push("levels must be an integer of at least 2");
+  }
+  if (!isFinitePositive(config.orderSize)) {
+    errors.push("orderSize must be a positive finite number");
+  }
+  if (!isFinitePositive(config.capital)) {
