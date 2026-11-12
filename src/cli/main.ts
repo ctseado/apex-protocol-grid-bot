@@ -39,3 +39,8 @@ const readString = (flags: ParsedFlags, key: string, fallback: string): string =
 const usage = (): string =>
   [
     "apex-protocol-grid [options]",
+    "  --symbol <asset>        trading pair symbol (default BTCUSDT)",
+    "  --lower <price>         lower grid bound",
+    "  --upper <price>         upper grid bound",
+    "  --levels <count>        number of grid levels",
+    "  --size <quantity>       order size per level",
