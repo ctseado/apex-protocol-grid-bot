@@ -58,3 +58,9 @@ export const validateGridConfig = (config: GridConfig): ValidationResult => {
     errors.push("orderSize must be a positive finite number");
   }
   if (!isFinitePositive(config.capital)) {
+    errors.push("capital must be a positive finite number");
+  }
+  if (
+    !Number.isFinite(config.feeRate) ||
+    config.feeRate < 0 ||
+    config.feeRate >= 1
