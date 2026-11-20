@@ -44,3 +44,9 @@ const usage = (): string =>
     "  --upper <price>         upper grid bound",
     "  --levels <count>        number of grid levels",
     "  --size <quantity>       order size per level",
+    "  --capital <amount>      available capital",
+    "  --fee <rate>            fee rate as decimal (default 0.001)",
+    "  --json                  print plan as JSON",
+  ].join("\n");
+
+const main = (): number => {
