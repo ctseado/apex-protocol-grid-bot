@@ -64,3 +64,9 @@ export const validateGridConfig = (config: GridConfig): ValidationResult => {
     !Number.isFinite(config.feeRate) ||
     config.feeRate < 0 ||
     config.feeRate >= 1
+  ) {
+    errors.push("feeRate must be a finite number between 0 and 1");
+  }
+
+  return { ok: errors.length === 0, errors };
+};
