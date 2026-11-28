@@ -50,3 +50,9 @@ const usage = (): string =>
   ].join("\n");
 
 const main = (): number => {
+  const flags = parseFlags(process.argv.slice(2));
+  if (flags.help === true) {
+    process.stdout.write(`${usage()}\n`);
+    return 0;
+  }
+
