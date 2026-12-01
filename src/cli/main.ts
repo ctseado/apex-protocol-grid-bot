@@ -56,3 +56,9 @@ const main = (): number => {
     return 0;
   }
 
+  const config: GridConfig = {
+    symbol: readString(flags, "symbol", "BTCUSDT"),
+    lowerPrice: readNumber(flags, "lower", 90000),
+    upperPrice: readNumber(flags, "upper", 110000),
+    levels: readNumber(flags, "levels", 10),
+    orderSize: readNumber(flags, "size", 0.001),
