@@ -62,3 +62,9 @@ const main = (): number => {
     upperPrice: readNumber(flags, "upper", 110000),
     levels: readNumber(flags, "levels", 10),
     orderSize: readNumber(flags, "size", 0.001),
+    capital: readNumber(flags, "capital", 1000),
+    feeRate: readNumber(flags, "fee", 0.001),
+  };
+
+  try {
+    const plan = buildGridPlan(config);
