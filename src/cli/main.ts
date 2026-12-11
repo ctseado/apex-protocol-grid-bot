@@ -68,3 +68,8 @@ const main = (): number => {
 
   try {
     const plan = buildGridPlan(config);
+    if (flags.json === true) {
+      process.stdout.write(`${JSON.stringify(plan, null, 2)}\n`);
+    } else {
+      process.stdout.write(`${summarizePlan(plan)}\n`);
+      process.stdout.write(
