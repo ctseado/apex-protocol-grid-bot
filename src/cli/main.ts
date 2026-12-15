@@ -73,3 +73,9 @@ const main = (): number => {
     } else {
       process.stdout.write(`${summarizePlan(plan)}\n`);
       process.stdout.write(
+        `capital_ok=${planFitsCapital(plan, config.capital)}\n`,
+      );
+    }
+    return 0;
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "unknown error";
