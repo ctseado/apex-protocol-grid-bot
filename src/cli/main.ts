@@ -79,3 +79,9 @@ const main = (): number => {
     return 0;
   } catch (error) {
     const message = error instanceof Error ? error.message : "unknown error";
+    process.stderr.write(`error: ${message}\n`);
+    return 1;
+  }
+};
+
+process.exitCode = main();
